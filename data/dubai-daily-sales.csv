@@ -1,5 +1,6 @@
-"# Dubai registered residential sales per day - TEX & TEX Real Estate, computed from Dubai Land Department open data, generated 2026-11-30. Free to republish with attribution and a link to https://data.tex.ae"
+"# Dubai registered residential sales per day - TEX & TEX Real Estate, computed from Dubai Land Department open data, generated 2026-12-01. Free to republish with attribution and a link to https://data.tex.ae"
 d,sales,value,median_psf
+2026-11-30,472,1172146099,1631
 2026-11-29,16,27053900,1879
 2026-11-28,53,86834104,1632
 2026-11-27,526,1340136841,1589
@@ -34,4 +35,3 @@ d,sales,value,median_psf
 2026-10-29,605,1553423275,1533
 2026-10-28,427,952103358,1727
 2026-10-27,400,1021473396,1713
-2026-10-26,506,1112096212,1768
