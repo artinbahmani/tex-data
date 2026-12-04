@@ -1,4 +1,4 @@
-"# Dubai median prices by district, bedroom count and property type 2026 - TEX & TEX Real Estate, computed from Dubai Land Department open data, generated 2026-12-03. Free to republish with attribution and a link to https://data.tex.ae"
+"# Dubai median prices by district, bedroom count and property type 2026 - TEX & TEX Real Estate, computed from Dubai Land Department open data, generated 2026-12-04. Free to republish with attribution and a link to https://data.tex.ae"
 area,rooms,ptype,sales,median_psf,median_price,median_sqft
 ABU HAIL,Not specified,Land,32,678,1850000,2500
 AL BADA,Not specified,Land,28,1266,5288756,3300
@@ -473,7 +473,7 @@ MAJAN,4 B/R,Unit,5,1173,2864197,4279
 MAJAN,NA,Unit,208,2079,1823292,952
 MAJAN,Not specified,Land,11,1029,15000000,16587
 MAJAN,Studio,Unit,2520,1590,675000,407
-MARSA DUBAI,1 B/R,Unit,110,3759,3838230,1046
+MARSA DUBAI,1 B/R,Unit,111,3758,3833280,1046
 MARSA DUBAI,2 B/R,Unit,158,4527,8336380,1979
 MARSA DUBAI,3 B/R,Unit,78,4846,14239447,3184
 MARSA DUBAI,4 B/R,Unit,20,5079,21521125,4328
