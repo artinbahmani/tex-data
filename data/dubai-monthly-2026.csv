@@ -1,4 +1,4 @@
-"# Dubai residential sales by month 2026 - TEX & TEX Real Estate, computed from Dubai Land Department open data, generated 2026-12-04. Free to republish with attribution and a link to https://data.tex.ae"
+"# Dubai residential sales by month 2026 - TEX & TEX Real Estate, computed from Dubai Land Department open data, generated 2026-12-05. Free to republish with attribution and a link to https://data.tex.ae"
 m,sales,median_psf,median_price,offplan_share
 2026-01,16928,1801,1825834,0.661
 2026-02,16281,1763,1635000,0.649
@@ -11,4 +11,4 @@ m,sales,median_psf,median_price,offplan_share
 2026-09,11082,1655,1300955,0.673
 2026-10,11591,1642,1360000,0.589
 2026-11,10155,1691,1401999,0.6
-2026-12,615,1793,1150000,0.698
+2026-12,911,1876,1232639,0.789
